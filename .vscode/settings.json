@@ -1,0 +1,31 @@
+{
+  "workbench.colorTheme": "Default Dark Modern",
+  "enableTelemetry": true,
+  "[dart]": {
+    "editor.tabSize": 2,
+    "editor.insertSpaces": true,
+    "editor.detectIndentation": false,
+    "editor.suggest.insertMode": "replace",
+    "editor.defaultFormatter": "Dart-Code.dart-code",
+    "editor.inlayHints.enabled": "offUnlessPressed"
+  },
+  "window.zoomLevel": -1,
+  "explorer.confirmDragAndDrop": false,
+  "jupyter.askForKernelRestart": false,
+  "pieces.OS.launchOnStartup": "Yes",
+  "pieces.cloudCapabilities": "Blended",
+  "pieces.telemetry": true,
+  "tabnine.experimentalAutoImports": true,
+  "chat.instructionsFilesLocations": {
+    ".github/instructions": true,
+    "C:\\Users\\venka\\AppData\\Local\\Temp\\postman-http-request-post-response.instructions.md": true,
+    "C:\\Users\\venka\\AppData\\Local\\Temp\\postman-http-request-pre-request.instructions.md": true,
+    "C:\\Users\\venka\\AppData\\Local\\Temp\\postman-collections-post-response.instructions.md": true,
+    "C:\\Users\\venka\\AppData\\Local\\Temp\\postman-collections-pre-request.instructions.md": true,
+    "C:\\Users\\venka\\AppData\\Local\\Temp\\postman-folder-post-response.instructions.md": true,
+    "C:\\Users\\venka\\AppData\\Local\\Temp\\postman-folder-pre-request.instructions.md": true
+  },
+  "docker.extension.enableComposeLanguageServer": false,
+  "python.defaultInterpreterPath": "c:\\Users\\venka\\AppData\\Local\\Microsoft\\WindowsApps\\python3.11.exe",
+  "postman.mcp.notifications.postmanMCP": false
+}
